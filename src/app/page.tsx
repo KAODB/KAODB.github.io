@@ -22,19 +22,21 @@ export default function Page() {
         <div className="mx-auto w-full max-w-2xl space-y-6">
           <div className="gap-2 gap-y-6 flex flex-col md:flex-row justify-between">
             <div className="gap-3 flex flex-col order-2 md:order-1">
-              <BlurFadeText
-                delay={BLUR_FADE_DELAY}
-                className="text-3xl font-semibold tracking-tighter sm:text-4xl lg:text-5xl"
-                yOffset={8}
-                text={DATA.name}
-              />
+              <h1>
+                <BlurFadeText
+                  delay={BLUR_FADE_DELAY}
+                  className="text-5xl leading-none sm:text-6xl"
+                  yOffset={8}
+                  text={DATA.name}
+                />
+              </h1>
               <BlurFade delay={BLUR_FADE_DELAY * 2}>
                 <p className="text-sm text-muted-foreground">
                   {DATA.legalName} · {DATA.location}
                 </p>
               </BlurFade>
               <BlurFade delay={BLUR_FADE_DELAY * 3}>
-                <p className="max-w-[600px] text-lg font-medium text-primary md:text-xl text-pretty">
+                <p className="max-w-[600px] text-lg font-medium text-brand md:text-xl text-pretty">
                   {DATA.description}
                 </p>
               </BlurFade>
@@ -75,7 +77,7 @@ export default function Page() {
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
           {DATA.focus.map((item, id) => (
             <BlurFade key={item.title} delay={BLUR_FADE_DELAY * 6 + id * 0.05}>
-              <div className="h-full rounded-xl border border-border p-4">
+              <div className="h-full rounded-xl border border-border bg-card p-4">
                 <h3 className="font-semibold">{item.title}</h3>
                 <p className="mt-1 text-sm text-muted-foreground">{item.text}</p>
               </div>
@@ -88,7 +90,7 @@ export default function Page() {
       <section id="work">
         <div className="flex min-h-0 flex-col gap-y-6">
           <BlurFade delay={BLUR_FADE_DELAY * 7}>
-            <h2 className="text-xl font-bold">Experience</h2>
+            <h2 className="text-3xl">Experience</h2>
           </BlurFade>
           <BlurFade delay={BLUR_FADE_DELAY * 8}>
             <WorkSection />
@@ -108,7 +110,7 @@ export default function Page() {
       <section id="research">
         <div className="flex min-h-0 flex-col gap-y-6">
           <BlurFade delay={BLUR_FADE_DELAY * 11}>
-            <h2 className="text-xl font-bold">Research</h2>
+            <h2 className="text-3xl">Research</h2>
           </BlurFade>
           <div className="flex flex-col gap-6">
             {DATA.research.map((paper, index) => (
@@ -150,12 +152,12 @@ export default function Page() {
       <section id="help">
         <div className="flex min-h-0 flex-col gap-y-6">
           <BlurFade delay={BLUR_FADE_DELAY * 14}>
-            <h2 className="text-xl font-bold">How I can help</h2>
+            <h2 className="text-3xl">How I can help</h2>
           </BlurFade>
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
             {DATA.help.map((item, id) => (
               <BlurFade key={item.who} delay={BLUR_FADE_DELAY * 15 + id * 0.05} className="h-full">
-                <div className="flex h-full flex-col gap-3 rounded-xl border border-border p-4">
+                <div className="flex h-full flex-col gap-3 rounded-xl border border-border bg-card p-4">
                   <h3 className="font-semibold leading-snug">{item.who}</h3>
                   <p className="flex-1 text-sm text-muted-foreground">{item.what}</p>
                   <a

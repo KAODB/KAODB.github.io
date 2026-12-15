@@ -11,8 +11,6 @@ export const DATA = {
   url: "https://kaodb.github.io",
   location: "Kaohsiung, Taiwan",
   legalName: "Jui-Chang Kao",
-  description:
-    "Clinical reasoning under uncertainty: in the ER, and where there is no ER.",
   role:
     "Incoming emergency medicine resident, and co-founder and CEO of Diagmind. I build AI for medical education and research tools for space medicine.",
   avatarUrl: "/ivan.jpg",

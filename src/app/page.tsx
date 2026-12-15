@@ -35,11 +35,6 @@ export default function Page() {
                   {DATA.legalName} · {DATA.location}
                 </p>
               </BlurFade>
-              <BlurFade delay={BLUR_FADE_DELAY * 3}>
-                <p className="max-w-[600px] text-lg font-medium text-brand md:text-xl text-pretty">
-                  {DATA.description}
-                </p>
-              </BlurFade>
               <BlurFade delay={BLUR_FADE_DELAY * 4}>
                 <p className="max-w-[600px] text-muted-foreground md:text-lg text-pretty">
                   {DATA.role}

@@ -4,26 +4,28 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { DATA } from "@/data/resume";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { FlickeringGrid } from "@/components/magicui/flickering-grid";
 
-const geist = Geist({
-  subsets: ["latin"],
+// Local files (latin subset from Google Fonts, OFL): fetching them at build time made deploys fail at random
+const geist = localFont({
+  src: "../fonts/Geist.woff2",
+  weight: "100 900",
   variable: "--font-sans",
-  weight: ["400", "500", "600", "700"],
 });
 
-const geistMono = Geist_Mono({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+const geistMono = localFont({
+  src: "../fonts/GeistMono.woff2",
+  weight: "100 900",
   variable: "--font-mono",
 });
 
-const instrumentSerif = Instrument_Serif({
-  subsets: ["latin"],
+const instrumentSerif = localFont({
+  src: "../fonts/InstrumentSerif.woff2",
   weight: "400",
   variable: "--font-display",
+  adjustFontFallback: "Times New Roman",
 });
 
 export const metadata: Metadata = {

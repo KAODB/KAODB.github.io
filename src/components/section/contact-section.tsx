@@ -5,8 +5,8 @@ import { DATA } from "@/data/resume";
 export default function ContactSection() {
   return (
     <div className="border rounded-xl p-10 relative">
-      <div className="absolute -top-4 border bg-primary z-10 rounded-xl px-4 py-1 left-1/2 -translate-x-1/2">
-        <span className="text-background text-sm font-medium">Contact</span>
+      <div className="absolute -top-4 border bg-background z-10 rounded-xl px-4 py-1 left-1/2 -translate-x-1/2">
+        <span className="text-muted-foreground text-sm font-medium">Contact</span>
       </div>
       <div className="absolute inset-0 top-0 left-0 right-0 h-1/2 rounded-xl overflow-hidden">
         <FlickeringGrid
@@ -20,12 +20,12 @@ export default function ContactSection() {
         />
       </div>
       <div className="relative flex flex-col items-center gap-4 text-center">
-        <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
+        <h2 className="text-4xl sm:text-5xl">
           Get in Touch
         </h2>
         <div className="grid w-full max-w-lg grid-cols-1 gap-3 text-left sm:grid-cols-2">
-          <div className="rounded-xl border border-border bg-background p-4">
-            <p className="text-xs font-medium uppercase tracking-wide text-primary">Business</p>
+          <div className="rounded-xl border border-border bg-card p-4">
+            <p className="text-xs font-medium uppercase tracking-wide text-brand">Business</p>
             <p className="mt-1 text-sm text-muted-foreground">Advising, research, Diagmind</p>
             <a
               href={`mailto:${DATA.contact.business}`}
@@ -34,7 +34,7 @@ export default function ContactSection() {
               {DATA.contact.business}
             </a>
           </div>
-          <div className="rounded-xl border border-border bg-background p-4">
+          <div className="rounded-xl border border-border bg-card p-4">
             <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">Personal</p>
             <p className="mt-1 text-sm text-muted-foreground">Everything else</p>
             <a
